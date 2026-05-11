@@ -17,10 +17,10 @@ def topology():
     #sta3 ap2'nin xi ile ayni y'si pozitif range'i kadar
     #sta4 ap2'nin xi ile ayni y'si negatif range'i kadar
 
-    sta1=net.addStation('sta1',position='-20,0,0',range=5)
-    sta2=net.addStation('sta2',position='-20,30,0',range=5)
-    sta3=net.addStation('sta3',position='20,30,0',range=5)
-    sta4=net.addStation('sta4',position='20,-30,0',range=5)
+    sta1=net.addStation('sta1',position='-20.0 ,0.0 ,0.0 ',range=5)
+    sta2=net.addStation('sta2',position='-20.0 ,30.0 ,0.0',range=5)
+    sta3=net.addStation('sta3',position='20.0 ,30.0, 0.0',range=5)
+    sta4=net.addStation('sta4',position='20.0, -30.0, 0.0',range=5)
 
 
     #access point
@@ -38,7 +38,7 @@ def topology():
 #access pointleri kablo ile birbirine baglama
     net.addLink(ap1,ap2)
 
-    net.plotGraph(max_x=100, max_y=100)
+    net.plotGraph(min_x=-50, max_x=50, min_y=-50, max_y=50)
 
 
     net.build()
